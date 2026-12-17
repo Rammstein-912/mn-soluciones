@@ -1,0 +1,44 @@
+# Pack de Identidad de Marca — MN Soluciones
+
+Identidad visual minimalista y geométrica para **MN Soluciones** (Servicio Técnico de Celulares y PC — San Martín, Mendoza).
+
+## Estructura del proyecto
+
+```text
+MN Soluciones/
+├── assets/
+│   ├── svg/                     # Archivos vectoriales originales (escalables sin pérdida)
+│   └── png/                     # Carpeta de salida para PNG exportados
+├── scripts/
+│   └── export-png.py            # Script automático de exportación SVG → PNG
+├── brand-guide.html             # Manual de marca interactivo (abrir en el navegador)
+└── README.md
+```
+
+## Qué archivo usar en cada caso
+
+| Uso | Archivo recomendado | Notas |
+| --- | --- | --- |
+| **Perfil Instagram / WhatsApp (Barra de Carga)** | `avatar-carga-oscuro.svg` o `avatar-carga-claro.svg` | Exportar a `1080x1080`. Margen de aire listo para recorte circular 1:1. |
+| **Perfil Instagram / WhatsApp (Anillo Abierto)** | `avatar-anillo-oscuro.svg` o `avatar-anillo-claro.svg` | Versión alternativa con punto de conexión. |
+| **Presupuestos, facturas y PDFs claros** | `logo-horizontal-claro.svg` | Para encabezados en papel o fondo blanco. En PNG usar `1920px` de ancho. |
+| **Banners, flyers o fondos oscuros** | `logo-horizontal-oscuro.svg` | Diseñado para Azul Profundo (`#0B2545`) o Grafito (`#111827`). |
+| **Estampado, sellos o grabado láser** | `logo-mono-negro.svg` | Versión 100% negra a una sola tinta. |
+| **Marca de agua sobre fotos** | `logo-mono-blanco.svg` | Versión 100% blanca para superponer con opacidad en fotos de reparaciones. |
+| **Stickers o sello sin texto** | `isotipo-carga.svg` o `isotipo-anillo.svg` | Las dos variantes finales del isotipo. |
+| **Pestaña del navegador (Web)** | `favicon.svg` | Versión simplificada de trazo grueso legible en tamaños pequeños. |
+
+## Cómo ver el manual de marca
+
+Abrí `brand-guide.html` en tu navegador para ver todos los isotipos, logotipos, paleta de colores con copiado rápido, tipografías, simulador de Instagram/WhatsApp y tarjeta de presentación.
+
+## Cómo exportar todos los SVG a PNG
+
+1. Instalá el renderizador SVG (una sola vez):
+   ```powershell
+   pip install resvg-py
+   ```
+2. Ejecutá el script desde la raíz del proyecto:
+   ```powershell
+   python scripts/export-png.py
+   ```

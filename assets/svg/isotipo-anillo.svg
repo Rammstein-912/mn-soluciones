@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <title>MN Soluciones - Isotipo Color</title>
+  <!-- Anillo geométrico abierto -->
+  <path
+    d="M 448.14 166.40 A 212 212 0 1 1 345.60 63.86"
+    stroke="#0B2545"
+    stroke-width="26"
+    stroke-linecap="round"
+  />
+  <!-- Punto de conexión / agilidad -->
+  <circle cx="405.91" cy="106.09" r="18" fill="#00A8E8" />
+  <!-- Monograma M (Azul Profundo) -->
+  <path
+    d="M 132 316 V 196 L 184 268 L 236 196 V 316"
+    stroke="#0B2545"
+    stroke-width="28"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Monograma N (Cian Tecnológico) -->
+  <path
+    d="M 276 316 V 196 L 380 316 V 196"
+    stroke="#00A8E8"
+    stroke-width="28"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

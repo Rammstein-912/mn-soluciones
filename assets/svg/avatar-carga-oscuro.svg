@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <title>MN Soluciones - Avatar Instagram Oscuro v4</title>
+  <rect width="512" height="512" fill="#0B2545" />
+  <g transform="translate(81.92, 81.92) scale(0.68)">
+    <circle cx="256" cy="256" r="208" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="28" />
+    <path d="M 256 48 A 208 208 0 1 1 55.09 202.17" stroke="#00A8E8" stroke-width="28" stroke-linecap="round" />
+    <path
+      d="M 132 316 V 196 L 184 268 L 236 196 V 316"
+      stroke="#FFFFFF"
+      stroke-width="28"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 276 316 V 196 L 380 316 V 196"
+      stroke="#00A8E8"
+      stroke-width="28"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>
