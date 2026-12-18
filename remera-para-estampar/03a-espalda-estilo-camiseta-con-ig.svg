@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" fill="none">
+  <title>MN Soluciones - Espalda Remera Opción 6 (Estilo Camiseta)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500&amp;family=Plus+Jakarta+Sans:wght@700&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Texto superior estilo camiseta -->
+  <text x="400" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="60" font-weight="700" letter-spacing="7" fill="#FFFFFF">
+    SERVICIO TÉCNICO
+  </text>
+
+  <!-- Isotipo grande centrado -->
+  <g transform="translate(144, 168) scale(1)">
+    <path d="M 448.14 166.40 A 212 212 0 1 1 345.60 63.86" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" />
+    <circle cx="405.91" cy="106.09" r="18" fill="#00A8E8" />
+    <path d="M 132 316 V 196 L 184 268 L 236 196 V 316" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 276 316 V 196 L 380 316 V 196" stroke="#00A8E8" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Marca y usuario debajo -->
+  <text x="400" y="756" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="46" font-weight="700" letter-spacing="7" fill="#00A8E8">
+    MN SOLUCIONES
+  </text>
+  <text x="400" y="818" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="30" font-weight="500" letter-spacing="1.5" fill="#94A3B8">
+    @mn.soluciones
+  </text>
+</svg>

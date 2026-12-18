@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <title>MN Soluciones - Isotipo Barra de Carga (Color Anillo v1)</title>
+  <!-- Pista circular de fondo -->
+  <circle
+    cx="256"
+    cy="256"
+    r="208"
+    stroke="#0B2545"
+    stroke-opacity="0.12"
+    stroke-width="28"
+  />
+  <!-- Arco de carga activo en Azul Profundo (mismo color del anillo v1) -->
+  <path
+    d="M 256 48 A 208 208 0 1 1 55.09 202.17"
+    stroke="#0B2545"
+    stroke-width="28"
+    stroke-linecap="round"
+  />
+  <!-- Monograma MN -->
+  <path
+    d="M 132 316 V 196 L 184 268 L 236 196 V 316"
+    stroke="#0B2545"
+    stroke-width="28"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M 276 316 V 196 L 380 316 V 196"
+    stroke="#00A8E8"
+    stroke-width="28"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

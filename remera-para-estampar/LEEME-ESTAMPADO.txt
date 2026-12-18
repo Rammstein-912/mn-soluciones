@@ -1,0 +1,30 @@
+GUIA DE ESTAMPADO — REMERA NEGRA (MN SOLUCIONES)
+=================================================
+
+Prenda base: Remera negra lisa (algodon o modal).
+Tecnica sugerida: DTF o Vinilo textil (colores exactos: Blanco #FFFFFF y Cian #00A8E8).
+Tipografia usada en textos: Plus Jakarta Sans Bold (Google Fonts).
+
+UBICACION DE ARCHIVOS:
+
+1. Pecho Izquierdo (lado del corazon):
+   - Archivo: 01-pecho-izquierdo-isotipo.svg
+   - Tamano sugerido: 8 cm x 8 cm
+
+2. Pecho Derecho:
+   - Archivo: 02-pecho-derecho-nahir.svg
+   - Tamano sugerido: 8 cm de ancho (proporcional)
+
+3. Espalda (elegir UNA de estas 3 variantes incluidas):
+   - Opcion 1 -> 03c-espalda-isotipo-grande.svg          (Solo isotipo grande + "MN SOLUCIONES")
+   - Opcion 2 -> 03a-espalda-estilo-camiseta-con-ig.svg  ("SERVICIO TECNICO" arriba + isotipo + "MN SOLUCIONES" + "@mn.soluciones")
+   - Opcion 3 -> 03b-espalda-estilo-camiseta-sin-ig.svg  ("SERVICIO TECNICO" arriba + isotipo + "MN SOLUCIONES")
+   - Tamano sugerido espalda: 24 a 26 cm de ancho, centrado en espalda alta.
+
+4. Manga Derecha:
+   - Archivo: 04-manga-derecha-apple-blanco.png (fondo transparente)
+   - Tamano sugerido: 4.5 a 5 cm de alto
+
+5. Manga Izquierda:
+   - Archivo: 05-manga-izquierda-android-verde-blanco.png (fondo transparente)
+   - Tamano sugerido: 5 cm de ancho

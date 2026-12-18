@@ -602,9 +602,9 @@
     }
 
     .biz-card {
-      aspect-ratio: 1.75 / 1;
-      border-radius: 20px;
-      padding: 28px 32px;
+      aspect-ratio: 9 / 5;
+      border-radius: 16px;
+      padding: 0;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -725,6 +725,7 @@
         <a href="#tipografia">Tipografía</a>
         <a href="#redes">Redes Sociales</a>
         <a href="#tarjeta">Tarjeta</a>
+        <a href="#evolucion">Evolución</a>
       </nav>
     </div>
   </header>
@@ -750,16 +751,11 @@
         </div>
       </div>
 
-      <div class="hero-dual-marks">
-        <div class="hero-mark-item">
-          <img src="assets/svg/isotipo-anillo.svg" alt="Isotipo Anillo" />
-          <strong>Anillo Abierto</strong>
+      <div class="hero-dual-marks" style="grid-template-columns: 1fr;">
+        <div class="hero-mark-item" style="border-color: var(--cyan); padding: 28px 20px;">
+          <img src="assets/svg/isotipo-anillo.svg" alt="Isotipo MN Soluciones" style="width: 148px; height: 148px;" />
+          <strong>Isotipo Oficial · MN Soluciones</strong>
           <span>isotipo-anillo.svg</span>
-        </div>
-        <div class="hero-mark-item" style="border-color: var(--cyan);">
-          <img src="assets/svg/isotipo-carga.svg" alt="Isotipo Barra de Carga" />
-          <strong>Barra de Carga</strong>
-          <span>isotipo-carga.svg</span>
         </div>
       </div>
     </div>
@@ -770,60 +766,59 @@
     <section id="isotipos" class="section-surface">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">01 · Isotipos</div>
-          <h2 class="section-title">Anillo Abierto y Barra de Carga</h2>
+          <div class="section-kicker">01 · Isotipo Oficial</div>
+          <h2 class="section-title">Símbolo y Avatares 1:1</h2>
           <p class="section-desc">
-            Las dos versiones principales del símbolo MN en sus variantes claras y oscuras para
-            stickers, perfiles y encabezados.
+            Isotipo principal con anillo geométrico abierto y punto de conexión, junto con sus
+            avatares optimizados para recorte circular en redes sociales.
           </p>
         </div>
 
         <div class="logo-grid">
-          <div class="logo-card">
+          <div class="logo-card" style="border-color: var(--cyan);">
             <div class="logo-stage bg-light square-icon">
-              <img src="assets/svg/isotipo-anillo.svg" alt="Isotipo Anillo" />
+              <img src="assets/svg/isotipo-anillo.svg" alt="Isotipo Oficial MN Soluciones" />
             </div>
             <div class="logo-meta">
               <div>
-                <strong>Isotipo Anillo Abierto</strong>
-                <small>Anillo con punto de conexión</small>
+                <strong>Isotipo Color Oficial</strong>
+                <small>Stickers, sellos y encabezados</small>
               </div>
               <span class="file-pill">isotipo-anillo.svg</span>
             </div>
           </div>
 
-          <div class="logo-card" style="border-color: var(--cyan);">
-            <div class="logo-stage bg-light square-icon">
-              <img src="assets/svg/isotipo-carga.svg" alt="Isotipo Barra de Carga" />
+          <div class="logo-card">
+            <div class="logo-stage bg-deep-blue square-icon">
+              <img
+                src="assets/svg/avatar-anillo-oscuro.svg"
+                alt="Avatar Oscuro 1:1"
+                style="max-height: 112px; border-radius: 50%; border: 2px solid #00A8E8;"
+              />
             </div>
             <div class="logo-meta">
               <div>
-                <strong>Isotipo Barra de Carga</strong>
-                <small>Anillo continuo estilo batería iOS</small>
+                <strong>Avatar Circular Oscuro</strong>
+                <small>Ideal para Instagram y WhatsApp (#0B2545)</small>
               </div>
-              <span class="file-pill">isotipo-carga.svg</span>
+              <span class="file-pill">avatar-anillo-oscuro.svg</span>
             </div>
           </div>
 
           <div class="logo-card">
-            <div class="logo-stage bg-deep-blue square-icon" style="gap: 20px;">
+            <div class="logo-stage bg-light square-icon">
               <img
-                src="assets/svg/avatar-anillo-oscuro.svg"
-                alt="Avatar Anillo Oscuro"
-                style="max-height: 96px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.2);"
-              />
-              <img
-                src="assets/svg/avatar-carga-oscuro.svg"
-                alt="Avatar Carga Oscuro"
-                style="max-height: 96px; border-radius: 50%; border: 2px solid #00A8E8;"
+                src="assets/svg/avatar-anillo-claro.svg"
+                alt="Avatar Claro 1:1"
+                style="max-height: 112px; border-radius: 50%; border: 1px solid var(--border);"
               />
             </div>
             <div class="logo-meta">
               <div>
-                <strong>Avatares 1:1 Oscuros</strong>
-                <small>Anillo vs Barra de Carga en #0B2545</small>
+                <strong>Avatar Circular Claro</strong>
+                <small>Alternativa sobre blanco (#FFFFFF)</small>
               </div>
-              <span class="file-pill">avatar-*-oscuro.svg</span>
+              <span class="file-pill">avatar-anillo-claro.svg</span>
             </div>
           </div>
         </div>
@@ -1065,29 +1060,27 @@
           <div class="section-kicker">05 · Vista Previa en Vivo</div>
           <h2 class="section-title">Perfil Circular en Instagram y WhatsApp</h2>
           <p class="section-desc">
-            Probá los cuatro avatares 1:1 en recorte circular real para elegir tu versión favorita.
+            Probá los dos avatares 1:1 oficiales en recorte circular real para Instagram y WhatsApp.
           </p>
         </div>
 
         <div class="social-controls" role="group" aria-label="Versión de avatar">
-          <button class="toggle-btn active" data-avatar="avatar-carga-oscuro.svg">Carga Oscuro</button>
-          <button class="toggle-btn" data-avatar="avatar-carga-claro.svg">Carga Claro</button>
-          <button class="toggle-btn" data-avatar="avatar-anillo-oscuro.svg">Anillo Oscuro</button>
-          <button class="toggle-btn" data-avatar="avatar-anillo-claro.svg">Anillo Claro</button>
+          <button class="toggle-btn active" data-avatar="avatar-anillo-oscuro.svg">Avatar Oscuro (#0B2545)</button>
+          <button class="toggle-btn" data-avatar="avatar-anillo-claro.svg">Avatar Claro (#FFFFFF)</button>
         </div>
 
         <div class="social-grid">
           <div class="phone-mock">
             <div class="mock-label">
               <span>Instagram · Perfil 1:1</span>
-              <span>@mn_soluciones_tecnologicas</span>
+              <span>@mn.soluciones</span>
             </div>
-            <span class="ig-handle">mn_soluciones_tecnologicas</span>
+            <span class="ig-handle">mn.soluciones</span>
             <div class="ig-header">
               <div class="ig-avatar-ring">
                 <img
                   id="ig-avatar-img"
-                  src="assets/svg/avatar-carga-oscuro.svg"
+                  src="assets/svg/avatar-anillo-oscuro.svg"
                   alt="Avatar Instagram MN Soluciones"
                 />
               </div>
@@ -1102,7 +1095,7 @@
               <p>
                 Servicio técnico de celulares y PC.<br />
                 Explicación simple, soluciones rápidas.<br />
-                San Martín, Mendoza · WA: 2634555695
+                San Martín, Mendoza · WA: 2634533334
               </p>
             </div>
           </div>
@@ -1110,14 +1103,14 @@
           <div class="phone-mock">
             <div class="mock-label">
               <span>WhatsApp Business · Chat</span>
-              <span>2634555695</span>
+              <span>2634533334</span>
             </div>
             <div class="wa-card">
               <div class="wa-topbar">
                 <img
                   id="wa-avatar-img"
                   class="wa-avatar"
-                  src="assets/svg/avatar-carga-oscuro.svg"
+                  src="assets/svg/avatar-anillo-oscuro.svg"
                   alt="Avatar WhatsApp MN Soluciones"
                 />
                 <div>
@@ -1146,47 +1139,91 @@
     <section id="tarjeta">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">06 · Papelería</div>
-          <h2 class="section-title">Tarjeta de Presentación Minimalista</h2>
+          <div class="section-kicker">06 · Papelería (90 × 50 mm)</div>
+          <h2 class="section-title">Tarjeta de Presentación con Mapa del Local</h2>
           <p class="section-desc">
-            Diseño frente y dorso con los datos de contacto del servicio técnico.
+            Diseño frente y dorso listo para imprenta, integrando el mapa minimalista de Ctro.
+            Comercial Echesortu (Pasaje 5, Local 12) y los datos reales del local.
+            <a href="tarjeta-impresion.html" style="color: var(--cyan); font-weight: 600; text-decoration: none; margin-left: 6px;">
+              Abrir versión para imprimir / PDF →
+            </a>
           </p>
         </div>
 
         <div class="cards-grid">
-          <div class="biz-card front">
-            <img class="biz-card-logo" src="assets/svg/logo-horizontal-oscuro.svg" alt="MN Soluciones" />
-            <div>
-              <p class="font-display" style="font-weight: 600; font-size: 1.05rem; margin-bottom: 4px;">
-                Servicio Técnico de Celulares &amp; PC
-              </p>
-              <p class="biz-tagline">Confianza, diagnóstico simple y soluciones ágiles.</p>
+          <div class="biz-card" style="background: #0B2545;">
+            <img
+              src="assets/print/tarjeta-frente-90x50mm.svg"
+              alt="Frente Tarjeta MN Soluciones"
+              style="width: 100%; height: 100%; object-fit: contain; display: block;"
+            />
+          </div>
+
+          <div class="biz-card" style="background: #FFFFFF; border: 1px solid var(--border);">
+            <img
+              src="assets/print/tarjeta-dorso-90x50mm.svg"
+              alt="Dorso Tarjeta MN Soluciones con Mapa"
+              style="width: 100%; height: 100%; object-fit: contain; display: block;"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVOLUCION Y TRANSICION DE MARCA -->
+    <section id="evolucion" class="section-surface">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">07 · Evolución de Marca</div>
+          <h2 class="section-title">Historia y Transición: 2021 → 2022 → 2026</h2>
+          <p class="section-desc">
+            Cómo evolucionó la identidad visual desde los primeros pasos en informática hasta la
+            marca minimalista actual enfocada en celulares y PC.
+          </p>
+        </div>
+
+        <div class="logo-grid">
+          <div class="logo-card">
+            <div class="logo-stage bg-white" style="height: 210px;">
+              <svg viewBox="190 88 160 162" style="max-height: 150px; width: auto;">
+                <image href="assets/legacy/rebranding-2022.png" width="1126" height="812" />
+              </svg>
+            </div>
+            <div class="logo-meta">
+              <div>
+                <strong>2021 · Origen</strong>
+                <small>MN Soluciones Informáticas · Trazos angulares</small>
+              </div>
+              <span class="file-pill">2021</span>
             </div>
           </div>
 
-          <div class="biz-card back">
-            <div style="display: flex; justify-content: space-between; align-items: center;">
-              <div>
-                <h3 class="font-display" style="color: var(--deep-blue); font-size: 1.2rem;">MN Soluciones</h3>
-                <span style="font-size: 0.85rem; color: var(--muted);">Servicio Técnico · Celulares &amp; PC</span>
-              </div>
-              <img src="assets/svg/isotipo-carga.svg" alt="Isotipo MN Soluciones" style="width: 48px; height: 48px;" />
+          <div class="logo-card">
+            <div class="logo-stage bg-white" style="height: 210px;">
+              <svg viewBox="648 75 150 212" style="max-height: 158px; width: auto;">
+                <image href="assets/legacy/rebranding-2022.png" width="1126" height="812" />
+              </svg>
             </div>
+            <div class="logo-meta">
+              <div>
+                <strong>2022 · Rebranding 3D</strong>
+                <small>Cinta con volumen, rectángulo negro y fuente condensada</small>
+              </div>
+              <span class="file-pill">2022</span>
+            </div>
+          </div>
 
-            <ul class="biz-contact-list">
-              <li>
-                <span class="biz-dot"></span>
-                <span><strong>WhatsApp:</strong> 2634555695</span>
-              </li>
-              <li>
-                <span class="biz-dot"></span>
-                <span><strong>Instagram:</strong> @mn_soluciones_tecnologicas</span>
-              </li>
-              <li>
-                <span class="biz-dot"></span>
-                <span><strong>Ubicación:</strong> San Martín, Mendoza</span>
-              </li>
-            </ul>
+          <div class="logo-card" style="border-color: var(--cyan);">
+            <div class="logo-stage bg-deep-blue" style="height: 210px; gap: 18px; flex-direction: column;">
+              <img src="assets/svg/logo-horizontal-oscuro.svg" alt="Logo 2026 MN Soluciones" style="max-height: 68px;" />
+            </div>
+            <div class="logo-meta">
+              <div>
+                <strong>2026 · Identidad Actual</strong>
+                <small>Geometría plana 1:1, Plus Jakarta Sans y nombre ágil</small>
+              </div>
+              <span class="file-pill">2026</span>
+            </div>
           </div>
         </div>
       </div>
