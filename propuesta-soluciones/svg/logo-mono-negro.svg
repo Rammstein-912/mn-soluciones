@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 280" fill="none">
+  <title>MN Soluciones - Logo Monocromo Negro (Solo Soluciones)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap');
+    </style>
+  </defs>
+  <g transform="translate(40, 40) scale(0.390625)">
+    <path d="M 448.14 166.40 A 212 212 0 1 1 345.60 63.86" stroke="#000000" stroke-width="26" stroke-linecap="round" />
+    <circle cx="405.91" cy="106.09" r="18" fill="#000000" />
+    <path d="M 132 316 V 196 L 184 268 L 236 196 V 316" stroke="#000000" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 276 316 V 196 L 380 316 V 196" stroke="#000000" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text
+    x="282"
+    y="167"
+    font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif"
+    font-size="80"
+    font-weight="700"
+    letter-spacing="-1.5"
+    fill="#000000"
+  >
+    Soluciones
+  </text>
+</svg>

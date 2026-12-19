@@ -121,24 +121,18 @@
 
   <line x1="404" y1="166" x2="854" y2="166" stroke="#E5E7EB" stroke-width="1.5" />
 
-  <!-- Datos de contacto -->
-  <circle cx="414" cy="230" r="6" fill="#00A8E8" />
-  <text x="434" y="237" font-family="'Inter', 'Segoe UI', sans-serif" font-size="19" fill="#111827">
-    <tspan font-weight="600">Local / WhatsApp:</tspan>
-    <tspan dx="6" font-weight="400">2634533334</tspan>
-  </text>
-
-  <circle cx="414" cy="294" r="6" fill="#00A8E8" />
-  <text x="434" y="301" font-family="'Inter', 'Segoe UI', sans-serif" font-size="19" fill="#111827">
+  <!-- Datos de contacto (sin teléfono porque va adelante) -->
+  <circle cx="414" cy="248" r="6" fill="#00A8E8" />
+  <text x="434" y="255" font-family="'Inter', 'Segoe UI', sans-serif" font-size="20" fill="#111827">
     <tspan font-weight="600">Instagram:</tspan>
     <tspan dx="6" font-weight="400">@mn.soluciones</tspan>
   </text>
 
-  <circle cx="414" cy="362" r="6" fill="#00A8E8" />
-  <text x="434" y="368" font-family="'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#111827">
+  <circle cx="414" cy="332" r="6" fill="#00A8E8" />
+  <text x="434" y="338" font-family="'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="600" fill="#111827">
     Ctro. Comercial Echesortu
   </text>
-  <text x="434" y="395" font-family="'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="400" fill="#4B5563">
+  <text x="434" y="366" font-family="'Inter', 'Segoe UI', sans-serif" font-size="18.5" font-weight="400" fill="#4B5563">
     Pasaje 5 · Local 12
   </text>
 

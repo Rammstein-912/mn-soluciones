@@ -30,11 +30,17 @@
   </text>
 
   <!-- Bajada corta -->
-  <text x="64" y="374" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="23" font-weight="600" fill="#FFFFFF">
+  <text x="64" y="346" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="23" font-weight="600" fill="#FFFFFF">
     Servicio Técnico de Celulares &amp; PC
   </text>
-  <text x="64" y="408" font-family="'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="400" fill="#94A3B8">
+  <text x="64" y="378" font-family="'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="400" fill="#94A3B8">
     Diagnóstico claro y soluciones ágiles.
+  </text>
+
+  <!-- WhatsApp adelante -->
+  <circle cx="71" cy="422" r="5.5" fill="#00A8E8" />
+  <text x="86" y="428" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">
+    WhatsApp: <tspan fill="#00A8E8">2634533334</tspan>
   </text>
 
   <!-- QR del local (sin texto debajo) -->

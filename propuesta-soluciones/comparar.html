@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Propuesta "[MN] Soluciones" — Comparación</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/svg/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --cyan: #00A8E8;
+      --deep-blue: #0B2545;
+      --graphite: #111827;
+      --white: #FFFFFF;
+      --light-bg: #F3F4F6;
+      --border: #E5E7EB;
+      --muted: #6B7280;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--light-bg);
+      color: var(--graphite);
+      padding: 36px 20px 64px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+    .hero {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 32px;
+    }
+    .hero h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.8rem;
+      color: var(--deep-blue);
+      margin-bottom: 8px;
+    }
+    .hero p { color: var(--muted); font-size: 0.96rem; max-width: 72ch; }
+    .section {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+    }
+    .section h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      color: var(--deep-blue);
+      margin-bottom: 6px;
+    }
+    .section-desc { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .stage {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .stage-box {
+      height: 170px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .stage-box img { max-width: 100%; max-height: 100px; object-fit: contain; }
+    .stage-meta {
+      padding: 12px 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--white);
+    }
+    .bg-w { background: #FFFFFF; }
+    .bg-db { background: #0B2545; }
+    .bg-gr { background: #111827; }
+    .bg-cy { background: #00A8E8; }
+    .biz-card {
+      aspect-ratio: 9 / 5;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 28px rgba(11, 37, 69, 0.08);
+    }
+    .biz-card img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .shirt-card {
+      background: var(--light-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .shirt-card svg { width: 100%; max-width: 340px; height: auto; }
+    .shirt-card span { font-size: 0.85rem; font-weight: 600; color: var(--deep-blue); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <h1>Propuesta Alternativa: [MN] Soluciones</h1>
+      <p>
+        Versión paralela (sin sobrescribir nada de lo anterior) donde el isotipo aporta el
+        <strong>MN</strong> y el texto dice directamente <strong>Soluciones</strong>.
+      </p>
+    </div>
+
+    <!-- LOGOS HORIZONTALES -->
+    <div class="section">
+      <h2>1. Logotipos Horizontales ([MN] Soluciones)</h2>
+      <p class="section-desc">Comparación en blanco, Azul Profundo, Grafito y Cian.</p>
+      <div class="grid-2">
+        <div class="stage">
+          <div class="stage-box bg-w"><img src="svg/logo-horizontal-claro.svg" alt="Claro" /></div>
+          <div class="stage-meta"><strong>Horizontal Claro</strong><span>svg/logo-horizontal-claro.svg</span></div>
+        </div>
+        <div class="stage">
+          <div class="stage-box bg-db"><img src="svg/logo-horizontal-oscuro.svg" alt="Oscuro" /></div>
+          <div class="stage-meta"><strong>Horizontal Oscuro</strong><span>svg/logo-horizontal-oscuro.svg</span></div>
+        </div>
+        <div class="stage">
+          <div class="stage-box bg-w"><img src="svg/logo-mono-negro.svg" alt="Mono Negro" /></div>
+          <div class="stage-meta"><strong>Monocromo Negro</strong><span>svg/logo-mono-negro.svg</span></div>
+        </div>
+        <div class="stage">
+          <div class="stage-box bg-cy"><img src="svg/logo-mono-blanco.svg" alt="Mono Blanco" /></div>
+          <div class="stage-meta"><strong>Monocromo Blanco</strong><span>svg/logo-mono-blanco.svg</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TARJETA DE PRESENTACION -->
+    <div class="section">
+      <h2>2. Tarjeta de Presentación (90 × 50 mm)</h2>
+      <p class="section-desc">Frente con [MN] Soluciones + QR real y dorso con mapa de la galería.</p>
+      <div class="grid-2">
+        <div class="biz-card" style="background: #0B2545;">
+          <img src="tarjeta-frente-90x50mm.svg" alt="Tarjeta Frente" />
+        </div>
+        <div class="biz-card" style="background: #FFFFFF;">
+          <img src="tarjeta-dorso-90x50mm.svg" alt="Tarjeta Dorso" />
+        </div>
+      </div>
+    </div>
+
+    <!-- REMERA ESPALDA -->
+    <div class="section">
+      <h2>3. Espalda de la Remera (solo "SOLUCIONES")</h2>
+      <p class="section-desc">El isotipo gigante arriba aporta el MN y abajo queda limpio "SOLUCIONES".</p>
+      <div class="grid-2">
+        <div class="shirt-card">
+          <svg viewBox="0 0 500 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 176 48 C 216 62, 284 62, 324 48 L 408 82 L 468 176 L 404 218 L 376 172 V 512 H 124 V 172 L 96 218 L 32 176 L 92 82 Z" fill="#14181F" stroke="#272D38" stroke-width="3" stroke-linejoin="round" />
+            <g transform="translate(186, 134) scale(0.25)">
+              <path d="M 448.14 166.40 A 212 212 0 1 1 345.60 63.86" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" />
+              <circle cx="405.91" cy="106.09" r="18" fill="#00A8E8" />
+              <path d="M 132 316 V 196 L 184 268 L 236 196 V 316" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M 276 316 V 196 L 380 316 V 196" stroke="#00A8E8" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+            </g>
+            <text x="250" y="286" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#FFFFFF">SOLUCIONES</text>
+          </svg>
+          <span>Opción 1 · Isotipo Grande + SOLUCIONES</span>
+        </div>
+
+        <div class="shirt-card">
+          <svg viewBox="0 0 500 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 176 48 C 216 62, 284 62, 324 48 L 408 82 L 468 176 L 404 218 L 376 172 V 512 H 124 V 172 L 96 218 L 32 176 L 92 82 Z" fill="#14181F" stroke="#272D38" stroke-width="3" stroke-linejoin="round" />
+            <text x="250" y="124" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="18.5" font-weight="700" letter-spacing="2.2" fill="#FFFFFF">SERVICIO TÉCNICO</text>
+            <g transform="translate(186, 154) scale(0.25)">
+              <path d="M 448.14 166.40 A 212 212 0 1 1 345.60 63.86" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" />
+              <circle cx="405.91" cy="106.09" r="18" fill="#00A8E8" />
+              <path d="M 132 316 V 196 L 184 268 L 236 196 V 316" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M 276 316 V 196 L 380 316 V 196" stroke="#00A8E8" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+            </g>
+            <text x="250" y="308" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#FFFFFF">SOLUCIONES</text>
+          </svg>
+          <span>Opción 3 · SERVICIO TÉCNICO + Isotipo + SOLUCIONES</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

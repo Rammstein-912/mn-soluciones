@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 96" fill="none">
+  <title>MN Soluciones - Estampado Cintura Espalda (Instagram @mn.soluciones)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500&amp;display=swap');
+    </style>
+  </defs>
+  <!-- Ícono minimalista de Instagram -->
+  <g transform="translate(88, 24)">
+    <rect x="2" y="2" width="44" height="44" rx="12" stroke="#00A8E8" stroke-width="4" />
+    <circle cx="24" cy="24" r="10.5" stroke="#00A8E8" stroke-width="4" />
+    <circle cx="36" cy="12" r="2.8" fill="#00A8E8" />
+  </g>
+  <!-- @mn.soluciones -->
+  <text x="150" y="59" font-family="'Inter', 'Segoe UI', sans-serif" font-size="36" font-weight="500" letter-spacing="0.8" fill="#FFFFFF">
+    @mn.soluciones
+  </text>
+</svg>

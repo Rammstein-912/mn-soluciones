@@ -15,16 +15,19 @@ UBICACION DE ARCHIVOS:
    - Archivo: 02-pecho-derecho-nahir.svg
    - Tamano sugerido: 8 cm de ancho (proporcional)
 
-3. Espalda (elegir UNA de estas 3 variantes incluidas):
+3. Espalda (elegir UNA de estas 2 variantes incluidas):
    - Opcion 1 -> 03c-espalda-isotipo-grande.svg          (Solo isotipo grande + "MN SOLUCIONES")
-   - Opcion 2 -> 03a-espalda-estilo-camiseta-con-ig.svg  ("SERVICIO TECNICO" arriba + isotipo + "MN SOLUCIONES" + "@mn.soluciones")
-   - Opcion 3 -> 03b-espalda-estilo-camiseta-sin-ig.svg  ("SERVICIO TECNICO" arriba + isotipo + "MN SOLUCIONES")
-   - Tamano sugerido espalda: 24 a 26 cm de ancho, centrado en espalda alta.
+   - Opcion 3 -> 03b-espalda-estilo-camiseta-sin-ig.svg  ("SERVICIO TECNICO" + isotipo + "MN SOLUCIONES")
+   - Tamano sugerido espalda: 19 a 21 cm de ancho, centrado en espalda media-alta.
 
 4. Manga Derecha:
-   - Archivo: 04-manga-derecha-apple-blanco.png (fondo transparente)
-   - Tamano sugerido: 4.5 a 5 cm de alto
+   - Archivo: 04-manga-derecha-android-verde-blanco.png (fondo transparente)
+   - Tamano sugerido: 5 cm de ancho
 
 5. Manga Izquierda:
-   - Archivo: 05-manga-izquierda-android-verde-blanco.png (fondo transparente)
-   - Tamano sugerido: 5 cm de ancho
+   - Archivo: 05-manga-izquierda-apple-blanco.png (fondo transparente)
+   - Tamano sugerido: 4.5 a 5 cm de alto
+
+6. Cintura Espalda (parte baja trasera, opcional):
+   - Archivo: 06-espalda-cintura-instagram.svg (Icono Instagram cian + @mn.soluciones blanco)
+   - Tamano sugerido: 14 a 16 cm de ancho, centrado a 3-4 cm del borde inferior.
