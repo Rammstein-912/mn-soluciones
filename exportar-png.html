@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MN Soluciones — Exportador a PNG Transparente</title>
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --cyan: #00A8E8;
+      --deep-blue: #0B2545;
+      --graphite: #111827;
+      --white: #FFFFFF;
+      --light-bg: #F3F4F6;
+      --border: #E5E7EB;
+      --muted: #6B7280;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--light-bg);
+      color: var(--graphite);
+      padding: 36px 20px 60px;
+    }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .header {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px 30px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .header h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.5rem;
+      color: var(--deep-blue);
+      margin-bottom: 4px;
+    }
+    .header p { color: var(--muted); font-size: 0.92rem; }
+    .btn-all {
+      background: var(--cyan);
+      color: var(--white);
+      border: none;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .btn-all:hover { background: #0092CA; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .preview {
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background-image: linear-gradient(45deg, #E5E7EB 25%, transparent 25%),
+        linear-gradient(-45deg, #E5E7EB 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #E5E7EB 75%),
+        linear-gradient(-45deg, transparent 75%, #E5E7EB 75%);
+      background-size: 18px 18px;
+      background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+      background-color: #F9FAFB;
+    }
+    .preview.dark { background-color: #0B2545; background-image: none; }
+    .preview img { max-width: 100%; max-height: 105px; object-fit: contain; }
+    .body {
+      padding: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .body strong {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--deep-blue);
+      font-size: 0.95rem;
+    }
+    .btns {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .dl-btn {
+      flex: 1;
+      border: 1px solid var(--border);
+      background: var(--light-bg);
+      color: var(--graphite);
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .dl-btn:hover {
+      border-color: var(--cyan);
+      background: rgba(0, 168, 232, 0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <h1>Exportar Imágenes PNG para Redes Sociales</h1>
+        <p>Descargá cada logo en PNG transparente en <strong>512px</strong>, <strong>1080px</strong> (Instagram/WhatsApp) o <strong>1920px</strong>.</p>
+      </div>
+      <button id="dl-all" class="btn-all">Descargar Todos (1080px para Redes)</button>
+    </div>
+    <div id="grid" class="grid"></div>
+  </div>
+
+  <script>
+    const ITEMS = [{"name": "avatar-anillo-claro", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" fill=\"none\">\n  <title>MN Soluciones - Avatar Instagram / WhatsApp Claro</title>\n  <!-- Fondo claro optimizado para recorte circular 1:1 -->\n  <rect width=\"512\" height=\"512\" fill=\"#FFFFFF\" />\n  <!-- Isotipo centrado con margen de aire generoso (68% de escala) -->\n  <g transform=\"translate(81.92, 81.92) scale(0.68)\">\n    <path\n      d=\"M 448.14 166.40 A 212 212 0 1 1 345.60 63.86\"\n      stroke=\"#0B2545\"\n      stroke-width=\"26\"\n      stroke-linecap=\"round\"\n    />\n    <circle cx=\"405.91\" cy=\"106.09\" r=\"18\" fill=\"#00A8E8\" />\n    <path\n      d=\"M 132 316 V 196 L 184 268 L 236 196 V 316\"\n      stroke=\"#0B2545\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n    <path\n      d=\"M 276 316 V 196 L 380 316 V 196\"\n      stroke=\"#00A8E8\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n  </g>\n</svg>\n"}, {"name": "avatar-anillo-oscuro", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" fill=\"none\">\n  <title>MN Soluciones - Avatar Instagram / WhatsApp Oscuro</title>\n  <!-- Fondo Azul Profundo optimizado para recorte circular 1:1 -->\n  <rect width=\"512\" height=\"512\" fill=\"#0B2545\" />\n  <!-- Isotipo centrado con margen de aire generoso (68% de escala) -->\n  <g transform=\"translate(81.92, 81.92) scale(0.68)\">\n    <path\n      d=\"M 448.14 166.40 A 212 212 0 1 1 345.60 63.86\"\n      stroke=\"#FFFFFF\"\n      stroke-width=\"26\"\n      stroke-linecap=\"round\"\n    />\n    <circle cx=\"405.91\" cy=\"106.09\" r=\"18\" fill=\"#00A8E8\" />\n    <path\n      d=\"M 132 316 V 196 L 184 268 L 236 196 V 316\"\n      stroke=\"#FFFFFF\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n    <path\n      d=\"M 276 316 V 196 L 380 316 V 196\"\n      stroke=\"#00A8E8\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n  </g>\n</svg>\n"}, {"name": "favicon", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" fill=\"none\">\n  <title>MN Soluciones - Favicon</title>\n  <!-- Contenedor circular limpio para máxima legibilidad en pestañas -->\n  <circle cx=\"256\" cy=\"256\" r=\"240\" fill=\"#0B2545\" />\n  <!-- Monograma simplificado con trazo grueso -->\n  <path\n    d=\"M 118 326 V 186 L 178 268 L 238 186 V 326\"\n    stroke=\"#FFFFFF\"\n    stroke-width=\"38\"\n    stroke-linecap=\"round\"\n    stroke-linejoin=\"round\"\n  />\n  <path\n    d=\"M 282 326 V 186 L 394 326 V 186\"\n    stroke=\"#00A8E8\"\n    stroke-width=\"38\"\n    stroke-linecap=\"round\"\n    stroke-linejoin=\"round\"\n  />\n</svg>\n"}, {"name": "isotipo-anillo", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" fill=\"none\">\n  <title>MN Soluciones - Isotipo Color</title>\n  <!-- Anillo geométrico abierto -->\n  <path\n    d=\"M 448.14 166.40 A 212 212 0 1 1 345.60 63.86\"\n    stroke=\"#0B2545\"\n    stroke-width=\"26\"\n    stroke-linecap=\"round\"\n  />\n  <!-- Punto de conexión / agilidad -->\n  <circle cx=\"405.91\" cy=\"106.09\" r=\"18\" fill=\"#00A8E8\" />\n  <!-- Monograma M (Azul Profundo) -->\n  <path\n    d=\"M 132 316 V 196 L 184 268 L 236 196 V 316\"\n    stroke=\"#0B2545\"\n    stroke-width=\"28\"\n    stroke-linecap=\"round\"\n    stroke-linejoin=\"round\"\n  />\n  <!-- Monograma N (Cian Tecnológico) -->\n  <path\n    d=\"M 276 316 V 196 L 380 316 V 196\"\n    stroke=\"#00A8E8\"\n    stroke-width=\"28\"\n    stroke-linecap=\"round\"\n    stroke-linejoin=\"round\"\n  />\n</svg>\n"}, {"name": "logo-horizontal-claro", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 960 280\" fill=\"none\">\n  <title>MN Soluciones - Logo Horizontal Claro</title>\n  <defs>\n    <style>\n      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&amp;display=swap');\n    </style>\n  </defs>\n  <!-- Isotipo -->\n  <g transform=\"translate(40, 40) scale(0.390625)\">\n    <path\n      d=\"M 448.14 166.40 A 212 212 0 1 1 345.60 63.86\"\n      stroke=\"#0B2545\"\n      stroke-width=\"26\"\n      stroke-linecap=\"round\"\n    />\n    <circle cx=\"405.91\" cy=\"106.09\" r=\"18\" fill=\"#00A8E8\" />\n    <path\n      d=\"M 132 316 V 196 L 184 268 L 236 196 V 316\"\n      stroke=\"#0B2545\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n    <path\n      d=\"M 276 316 V 196 L 380 316 V 196\"\n      stroke=\"#00A8E8\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n  </g>\n  <!-- Logotipo -->\n  <text\n    x=\"284\"\n    y=\"166\"\n    font-family=\"'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif\"\n    font-size=\"76\"\n    letter-spacing=\"-1.5\"\n  >\n    <tspan font-weight=\"700\" fill=\"#0B2545\">MN</tspan>\n    <tspan font-weight=\"500\" fill=\"#111827\" dx=\"14\">Soluciones</tspan>\n  </text>\n</svg>\n"}, {"name": "logo-horizontal-oscuro", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 960 280\" fill=\"none\">\n  <title>MN Soluciones - Logo Horizontal Oscuro</title>\n  <defs>\n    <style>\n      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&amp;display=swap');\n    </style>\n  </defs>\n  <!-- Isotipo -->\n  <g transform=\"translate(40, 40) scale(0.390625)\">\n    <path\n      d=\"M 448.14 166.40 A 212 212 0 1 1 345.60 63.86\"\n      stroke=\"#FFFFFF\"\n      stroke-width=\"26\"\n      stroke-linecap=\"round\"\n    />\n    <circle cx=\"405.91\" cy=\"106.09\" r=\"18\" fill=\"#00A8E8\" />\n    <path\n      d=\"M 132 316 V 196 L 184 268 L 236 196 V 316\"\n      stroke=\"#FFFFFF\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n    <path\n      d=\"M 276 316 V 196 L 380 316 V 196\"\n      stroke=\"#00A8E8\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n  </g>\n  <!-- Logotipo -->\n  <text\n    x=\"284\"\n    y=\"166\"\n    font-family=\"'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif\"\n    font-size=\"76\"\n    letter-spacing=\"-1.5\"\n  >\n    <tspan font-weight=\"700\" fill=\"#FFFFFF\">MN</tspan>\n    <tspan font-weight=\"500\" fill=\"#E5E7EB\" dx=\"14\">Soluciones</tspan>\n  </text>\n</svg>\n"}, {"name": "logo-mono-blanco", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 960 280\" fill=\"none\">\n  <title>MN Soluciones - Logo Monocromo Blanco</title>\n  <defs>\n    <style>\n      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&amp;display=swap');\n    </style>\n  </defs>\n  <!-- Isotipo 100% blanco -->\n  <g transform=\"translate(40, 40) scale(0.390625)\">\n    <path\n      d=\"M 448.14 166.40 A 212 212 0 1 1 345.60 63.86\"\n      stroke=\"#FFFFFF\"\n      stroke-width=\"26\"\n      stroke-linecap=\"round\"\n    />\n    <circle cx=\"405.91\" cy=\"106.09\" r=\"18\" fill=\"#FFFFFF\" />\n    <path\n      d=\"M 132 316 V 196 L 184 268 L 236 196 V 316\"\n      stroke=\"#FFFFFF\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n    <path\n      d=\"M 276 316 V 196 L 380 316 V 196\"\n      stroke=\"#FFFFFF\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n  </g>\n  <!-- Logotipo 100% blanco -->\n  <text\n    x=\"284\"\n    y=\"166\"\n    font-family=\"'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif\"\n    font-size=\"76\"\n    letter-spacing=\"-1.5\"\n    fill=\"#FFFFFF\"\n  >\n    <tspan font-weight=\"700\">MN</tspan>\n    <tspan font-weight=\"500\" dx=\"14\">Soluciones</tspan>\n  </text>\n</svg>\n"}, {"name": "logo-mono-negro", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 960 280\" fill=\"none\">\n  <title>MN Soluciones - Logo Monocromo Negro</title>\n  <defs>\n    <style>\n      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&amp;display=swap');\n    </style>\n  </defs>\n  <!-- Isotipo 100% negro -->\n  <g transform=\"translate(40, 40) scale(0.390625)\">\n    <path\n      d=\"M 448.14 166.40 A 212 212 0 1 1 345.60 63.86\"\n      stroke=\"#000000\"\n      stroke-width=\"26\"\n      stroke-linecap=\"round\"\n    />\n    <circle cx=\"405.91\" cy=\"106.09\" r=\"18\" fill=\"#000000\" />\n    <path\n      d=\"M 132 316 V 196 L 184 268 L 236 196 V 316\"\n      stroke=\"#000000\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n    <path\n      d=\"M 276 316 V 196 L 380 316 V 196\"\n      stroke=\"#000000\"\n      stroke-width=\"28\"\n      stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"\n    />\n  </g>\n  <!-- Logotipo 100% negro -->\n  <text\n    x=\"284\"\n    y=\"166\"\n    font-family=\"'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif\"\n    font-size=\"76\"\n    letter-spacing=\"-1.5\"\n    fill=\"#000000\"\n  >\n    <tspan font-weight=\"700\">MN</tspan>\n    <tspan font-weight=\"500\" dx=\"14\">Soluciones</tspan>\n  </text>\n</svg>\n"}];
+    const grid = document.getElementById('grid');
+
+    function parseViewBox(svg) {
+      const m = svg.match(/viewBox\s*=\s*["']\s*[\d.-]+\s+[\d.-]+\s+([\d.]+)\s+([\d.]+)\s*["']/);
+      return m ? [parseFloat(m[1]), parseFloat(m[2])] : [512, 512];
+    }
+
+    async function exportPng(item, targetW) {
+      const [vbW, vbH] = parseViewBox(item.svg);
+      const targetH = Math.round(targetW * (vbH / vbW));
+      const cv = document.createElement('canvas');
+      cv.width = targetW;
+      cv.height = targetH;
+      const ctx = cv.getContext('2d');
+
+      const blob = new Blob([item.svg], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      await new Promise((res, rej) => {
+        img.onload = res;
+        img.onerror = rej;
+        img.src = url;
+      });
+      ctx.drawImage(img, 0, 0, targetW, targetH);
+      URL.revokeObjectURL(url);
+
+      const pngUrl = cv.toDataURL('image/png');
+      const a = document.createElement('a');
+      a.href = pngUrl;
+      a.download = `${item.name}-${targetW}x${targetH}.png`;
+      a.click();
+    }
+
+    ITEMS.forEach((item) => {
+      const isDark = item.name.includes('oscuro') || item.name.includes('mono-blanco');
+      const card = document.createElement('div');
+      card.className = 'card';
+      const svgUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(item.svg);
+      card.innerHTML = `
+        <div class="preview ${isDark ? 'dark' : ''}">
+          <img src="${svgUrl}" alt="${item.name}" />
+        </div>
+        <div class="body">
+          <strong>${item.name}.svg</strong>
+          <div class="btns">
+            <button class="dl-btn" data-w="512">512px</button>
+            <button class="dl-btn" data-w="1080">1080px</button>
+            <button class="dl-btn" data-w="1920">1920px</button>
+          </div>
+        </div>
+      `;
+      card.querySelectorAll('.dl-btn').forEach((btn) => {
+        btn.addEventListener('click', () => exportPng(item, parseInt(btn.dataset.w, 10)));
+      });
+      grid.appendChild(card);
+    });
+
+    document.getElementById('dl-all').addEventListener('click', async () => {
+      for (const item of ITEMS) {
+        await exportPng(item, 1080);
+        await new Promise((r) => setTimeout(r, 180));
+      }
+    });
+  </script>
+</body>
+</html>

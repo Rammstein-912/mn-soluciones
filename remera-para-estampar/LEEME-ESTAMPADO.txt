@@ -1,33 +1,50 @@
-GUIA DE ESTAMPADO — REMERA NEGRA (MN SOLUCIONES)
-=================================================
+INSTRUCCIONES DE ESTAMPADO — REMERA NEGRA (MN SOLUCIONES)
+===========================================================
+¡LEER CON ATENCION ANTES DE ESTAMPAR!
 
-Prenda base: Remera negra lisa (algodon o modal).
-Tecnica sugerida: DTF o Vinilo textil (colores exactos: Blanco #FFFFFF y Cian #00A8E8).
-Tipografia usada en textos: Plus Jakarta Sans Bold (Google Fonts).
+- PRENDA: Remera NEGRA lisa.
+- TECNICA: Estampado DTF o Vinilo Textil.
+- IMPORTANTE: Respetar EXACTAMENTE los colores (NO cambiar a celeste comun ni verde oscuro)
+  y NO estirar ni deformar los archivos. Mantener proporcion original.
 
-UBICACION DE ARCHIVOS:
-
-1. Pecho Izquierdo (lado del corazon):
+-----------------------------------------------------------
+1) PECHO IZQUIERDO (LADO DEL CORAZON)
    - Archivo: 01-pecho-izquierdo-isotipo.svg
-   - Tamano sugerido: 8 cm x 8 cm
+   - Medida: 8 cm de ancho x 8 cm de alto.
+   - Ubicacion: A la altura del corazon (ni muy abajo ni pegado al cuello).
 
-2. Pecho Derecho:
-   - Archivo: 02-pecho-derecho-nahir.svg
-   - Tamano sugerido: 8 cm de ancho (proporcional)
+2) PECHO DERECHO (NOMBRE — HACER UNA REMERA POR CADA NOMBRE)
+   - Remera 1 -> Archivo: 02-pecho-derecho-nahir.svg     ("Nahir" + barra cian abajo)
+   - Remera 2 -> Archivo: 02b-pecho-derecho-fernando.svg ("Fernando" + barra cian abajo)
+   - Medida: 8 a 9 cm de ancho (altura proporcional).
+   - Ubicacion: Misma altura que el logo del pecho izquierdo, del lado derecho.
 
-3. Espalda (elegir UNA de estas 2 variantes incluidas):
-   - Opcion 1 -> 03c-espalda-isotipo-grande.svg          (Solo isotipo grande + "MN SOLUCIONES")
-   - Opcion 3 -> 03b-espalda-estilo-camiseta-sin-ig.svg  ("SERVICIO TECNICO" + isotipo + "MN SOLUCIONES")
-   - Tamano sugerido espalda: 19 a 21 cm de ancho, centrado en espalda media-alta.
+3) ESPALDA ALTA (ELEGIR LA QUE TE PIDA EL CLIENTE)
+   - Opcion 3 (Principal) -> 03b-espalda-estilo-camiseta-sin-ig.svg
+     ("SERVICIO TECNICO" arriba + isotipo MN + "MN SOLUCIONES")
+   - Opcion 1 (Alternativa) -> 03c-espalda-isotipo-grande.svg
+     (Solo isotipo grande + "MN SOLUCIONES")
+   - Medida: 19 a 21 cm de ancho MAXIMO (NO hacerla gigante de costura a costura).
+   - Ubicacion: Centrada en la espalda, dejando unos 8 a 10 cm debajo del cuello.
 
-4. Manga Derecha:
+4) CINTURA ESPALDA (PARTE DE ABAJO ATRAS)
+   - Archivo: 06-espalda-cintura-instagram.svg (Icono Instagram cian + "@mn.soluciones" blanco)
+   - Medida: 14 a 15 cm de ancho.
+   - Ubicacion: Centrado abajo en la espalda, a 3 o 4 cm del ruedo/borde inferior.
+
+5) MANGA DERECHA (AL PONERSE LA REMERA)
    - Archivo: 04-manga-derecha-android-verde-blanco.png (fondo transparente)
-   - Tamano sugerido: 5 cm de ancho
+   - Medida: 5 cm de ancho (proporcional).
+   - Ubicacion: Centrado en la manga derecha, a 2 o 3 cm arriba del borde de la manga.
 
-5. Manga Izquierda:
+6) MANGA IZQUIERDA (AL PONERSE LA REMERA)
    - Archivo: 05-manga-izquierda-apple-blanco.png (fondo transparente)
-   - Tamano sugerido: 4.5 a 5 cm de alto
+   - Medida: 4.5 a 5 cm de alto (proporcional).
+   - Ubicacion: Centrado en la manga izquierda, a 2 o 3 cm arriba del borde de la manga.
 
-6. Cintura Espalda (parte baja trasera, opcional):
-   - Archivo: 06-espalda-cintura-instagram.svg (Icono Instagram cian + @mn.soluciones blanco)
-   - Tamano sugerido: 14 a 16 cm de ancho, centrado a 3-4 cm del borde inferior.
+-----------------------------------------------------------
+REFERENCIA DE COLORES:
+- Blanco: #FFFFFF
+- Cian (barra, N y detalles): #00A8E8
+- Verde Android: #3DDC84
+- Tipografia (si hace falta convertir a curvas): Plus Jakarta Sans Bold / Inter Medium
