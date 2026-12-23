@@ -125,7 +125,7 @@
   <circle cx="414" cy="248" r="6" fill="#00A8E8" />
   <text x="434" y="255" font-family="'Inter', 'Segoe UI', sans-serif" font-size="20" fill="#111827">
     <tspan font-weight="600">Instagram:</tspan>
-    <tspan dx="6" font-weight="400">@mn.soluciones</tspan>
+    <tspan dx="6" font-weight="400">mn.soluciones</tspan>
   </text>
 
   <circle cx="414" cy="332" r="6" fill="#00A8E8" />

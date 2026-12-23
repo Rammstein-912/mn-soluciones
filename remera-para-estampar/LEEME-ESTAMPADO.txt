@@ -19,16 +19,14 @@ INSTRUCCIONES DE ESTAMPADO — REMERA NEGRA (MN SOLUCIONES)
    - Medida: 8 a 9 cm de ancho (altura proporcional).
    - Ubicacion: Misma altura que el logo del pecho izquierdo, del lado derecho.
 
-3) ESPALDA ALTA (ELEGIR LA QUE TE PIDA EL CLIENTE)
-   - Opcion 3 (Principal) -> 03b-espalda-estilo-camiseta-sin-ig.svg
-     ("SERVICIO TECNICO" arriba + isotipo MN + "MN SOLUCIONES")
-   - Opcion 1 (Alternativa) -> 03c-espalda-isotipo-grande.svg
-     (Solo isotipo grande + "MN SOLUCIONES")
-   - Medida: 19 a 21 cm de ancho MAXIMO (NO hacerla gigante de costura a costura).
-   - Ubicacion: Centrada en la espalda, dejando unos 8 a 10 cm debajo del cuello.
+3) ESPALDA ALTA (SEPARADO EN 2 PIEZAS PARA UBICAR MEJOR, O TODO JUNTO)
+   - Pieza A (Arriba, altura hombros) -> 03e-espalda-servicio-tecnico-texto.svg ("SERVICIO TECNICO", 20-22 cm ancho)
+   - Pieza B (Debajo, centro espalda)  -> 03c-espalda-isotipo-grande.svg (Isotipo + "MN SOLUCIONES", 18-20 cm ancho)
+   - Alternativa todo junto en 1 pieza -> 03b-espalda-estilo-camiseta-sin-ig.svg (19 a 21 cm ancho MAXIMO)
+   - Ubicacion: "SERVICIO TECNICO" a ~7 cm del cuello y el logo debajo separado unos 4-5 cm.
 
 4) CINTURA ESPALDA (PARTE DE ABAJO ATRAS)
-   - Archivo: 06-espalda-cintura-instagram.svg (Icono Instagram cian + "@mn.soluciones" blanco)
+   - Archivo: 06-espalda-cintura-instagram.svg (Icono Instagram cian + "mn.soluciones" blanco)
    - Medida: 14 a 15 cm de ancho.
    - Ubicacion: Centrado abajo en la espalda, a 3 o 4 cm del ruedo/borde inferior.
 

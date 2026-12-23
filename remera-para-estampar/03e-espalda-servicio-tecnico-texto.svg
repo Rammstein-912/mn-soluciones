@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 120" fill="none">
+  <title>MN Soluciones - Texto Espalda Alta (SERVICIO TÉCNICO separado)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700&amp;display=swap');
+    </style>
+  </defs>
+  <text x="400" y="82" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="60" font-weight="700" letter-spacing="7" fill="#FFFFFF">
+    SERVICIO TÉCNICO
+  </text>
+</svg>
