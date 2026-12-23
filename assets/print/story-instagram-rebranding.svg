@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" fill="none">
+  <title>MN Soluciones - Story Instagram Cambio de Imagen (1080x1920)</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap');
+    </style>
+    <radialGradient id="bgGlow" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#00A8E8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#00A8E8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Fondo Azul Profundo -->
+  <rect width="1080" height="1920" fill="#0B2545" />
+  <rect width="1080" height="1920" fill="url(#bgGlow)" />
+
+  <!-- Aros geométricos sutiles -->
+  <circle cx="540" cy="760" r="360" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="2" />
+  <circle cx="540" cy="760" r="490" stroke="#00A8E8" stroke-opacity="0.06" stroke-width="2" />
+
+  <!-- Pill superior -->
+  <rect x="366" y="340" width="348" height="52" rx="26" fill="#00A8E8" fill-opacity="0.14" stroke="#00A8E8" stroke-opacity="0.45" stroke-width="1.5" />
+  <circle cx="398" cy="366" r="5.5" fill="#00A8E8" />
+  <text x="552" y="373" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="19" font-weight="700" letter-spacing="2.5" fill="#00A8E8">
+    NUEVA ETAPA · 2027
+  </text>
+
+  <!-- Isotipo central -->
+  <circle cx="540" cy="740" r="196" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+  <g transform="translate(381, 581) scale(0.62)">
+    <path d="M 448.14 166.40 A 212 212 0 1 1 345.60 63.86" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" />
+    <circle cx="405.91" cy="106.09" r="18" fill="#00A8E8" />
+    <path d="M 132 316 V 196 L 184 268 L 236 196 V 316" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 276 316 V 196 L 380 316 V 196" stroke="#00A8E8" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Titular principal -->
+  <text x="540" y="1068" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="72" font-weight="700" letter-spacing="-1.5" fill="#FFFFFF">
+    Misma confianza,
+  </text>
+  <text x="540" y="1154" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="72" font-weight="700" letter-spacing="-1.5" fill="#00A8E8">
+    nueva imagen.
+  </text>
+
+  <!-- Barra divisoria -->
+  <rect x="492" y="1202" width="96" height="6" rx="3" fill="#00A8E8" />
+
+  <!-- Bajada -->
+  <text x="540" y="1264" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="31" font-weight="600" fill="#E5E7EB">
+    MN Soluciones · Celulares &amp; PC
+  </text>
+
+  <!-- Footer solo con dirección limpia -->
+  <rect x="96" y="1496" width="888" height="116" rx="24" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5" />
+  <text x="540" y="1546" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="25" font-weight="500" fill="#E5E7EB">
+    Ctro. Comercial Echesortu y Casas · Pasaje 5, Local 12
+  </text>
+  <text x="540" y="1584" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="23" font-weight="400" fill="#94A3B8">
+    San Martín, Mendoza
+  </text>
+</svg>
